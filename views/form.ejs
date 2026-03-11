@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title><%= title %></title>
+</head>
+<body>
+  <h1>Escrever Mensagem</h1>
+  <form method="POST" action="/new">
+    <input type="text" name="messageUser" placeholder="Seu nome" required>
+    <textarea name="messageText" placeholder="Sua mensagem" required></textarea>
+    <button type="submit">Enviar</button>
+  </form>
+  <br>
+  <a href="/">Voltar</a>
+</body>
+</html>
